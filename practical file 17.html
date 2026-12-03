@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Animation Website</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 30px;
+        }
+
+        /* Keyframe Animation */
+        @keyframes headingAnimation {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        h1 {
+            animation: headingAnimation 2s;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 40px;
+        }
+
+        /* Card */
+        .card {
+            width: 250px;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid black;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 10px 20px gray;
+        }
+
+        /* Image */
+        .card img {
+            width: 200px;
+            height: 150px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        /* Button */
+        button {
+            padding: 10px 20px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background-color: green;
+        }
+
+        /* Keyframe Animation for Cards */
+        @keyframes cardAnimation {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card {
+            animation: cardAnimation 1.5s;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>My Creative Website</h1>
+        <p>CSS Transforms, Transitions and Animations</p>
+    </header>
+
+    <h2>Our Products</h2>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="product1.jpg" alt="Laptop">
+
+            <h3>Laptop</h3>
+
+            <p>
+                A modern laptop suitable for students and
+                everyday work.
+            </p>
+
+            <button type="button">Learn More</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="product2.jpg" alt="Smartphone">
+
+            <h3>Smartphone</h3>
+
+            <p>
+                A powerful smartphone with modern features
+                and excellent performance.
+            </p>
+
+            <button type="button">Learn More</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="product3.jpg" alt="Headphones">
+
+            <h3>Headphones</h3>
+
+            <p>
+                Comfortable headphones designed for music,
+                study and entertainment.
+            </p>
+
+            <button type="button">Learn More</button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

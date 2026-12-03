@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Daily News Portal</title>
+
+    <style>
+
+        /* Basic styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 3vh 2vw;
+        }
+
+        header h1 {
+            font-size: 5vw;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2vw;
+            padding: 2vh 2vw;
+            background-color: white;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: darkblue;
+            font-size: 1.1rem;
+        }
+
+        .news-container {
+            width: 90%;
+            margin: 3vh auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .news {
+            background-color: white;
+            width: 28rem;
+            padding: 2rem;
+            box-sizing: border-box;
+        }
+
+        .news h2 {
+            font-size: 1.5rem;
+        }
+
+        .news p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3vh;
+            background-color: darkblue;
+            color: white;
+        }
+
+        /* Tablet Breakpoint */
+        @media screen and (max-width: 900px) {
+
+            header h1 {
+                font-size: 7vw;
+            }
+
+            .news {
+                width: 42%;
+                padding: 1.5rem;
+            }
+
+            .news h2 {
+                font-size: 1.3rem;
+            }
+
+        }
+
+        /* Mobile Breakpoint */
+        @media screen and (max-width: 600px) {
+
+            header {
+                padding: 4vh 4vw;
+            }
+
+            header h1 {
+                font-size: 9vw;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .news-container {
+                width: 95%;
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .news {
+                width: 100%;
+                padding: 1rem;
+            }
+
+            .news h2 {
+                font-size: 1.2rem;
+            }
+
+            .news p {
+                font-size: 0.95rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Latest News and Updates</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#national">National</a>
+        <a href="#international">International</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+    </nav>
+
+    <main>
+
+        <div class="news-container">
+
+            <article class="news" id="home">
+                <h2>Today's Top News</h2>
+                <p>
+                    Stay updated with the latest news and important
+                    events happening around the world.
+                </p>
+            </article>
+
+            <article class="news" id="national">
+                <h2>National News</h2>
+                <p>
+                    Get the latest updates about important events,
+                    government decisions and developments across India.
+                </p>
+            </article>
+
+            <article class="news" id="international">
+                <h2>International News</h2>
+                <p>
+                    Read about major international events and
+                    developments from different parts of the world.
+                </p>
+            </article>
+
+            <article class="news" id="technology">
+                <h2>Technology</h2>
+                <p>
+                    Discover the latest developments in artificial
+                    intelligence, computers, software and technology.
+                </p>
+            </article>
+
+            <article class="news" id="sports">
+                <h2>Sports</h2>
+                <p>
+                    Get the latest sports news, match updates,
+                    scores and major sporting events.
+                </p>
+            </article>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Daily News Portal</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Byte-Sized Bites | Food Menu</title>
+    
+    <style>
+        /* --- Global Reset & Styling --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styling */
+        .header {
+            text-align: center;
+            padding: 2.5rem 1rem;
+            background: #1e293b;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- FLEXBOX CONTAINER (Menu Catalogue) --- */
+        .menu-container {
+            display: flex;                /* Enables Flexbox */
+            flex-direction: row;          /* Sets item flow direction horizontally */
+            flex-wrap: wrap;              /* Allows items to wrap onto the next line on smaller screens */
+            justify-content: center;      /* Centers the items horizontally */
+            align-items: stretch;         /* Ensures all cards stretch to equal height */
+            gap: 25px;                    /* Consistent spacing between flex items */
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* --- FLEXBOX ITEMS (Individual Product Cards) --- */
+        .menu-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            
+            /* Flex Sizing: grow, shrink, and base-width */
+            flex: 1 1 260px;              
+            max-width: 300px;             /* Prevents cards from getting too wide */
+            
+            /* Nested Flexbox for card content alignment */
+            display: flex;
+            flex-direction: column;       /* Stacks image, text content, and footer vertically */
+            transition: transform 0.2s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);  /* Hover effect */
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        /* Content Area inside Card */
+        .item-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;                 /* Fills available vertical space */
+            justify-content: space-between; /* Pushes the footer down evenly */
+        }
+
+        .item-content h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        .description {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        /* Card Footer (Price & Button) */
+        .item-footer {
+            display: flex;
+            justify-content: space-between; /* Pushes price to the left, button to the right */
+            align-items: center;            /* Vertically aligns price and button */
+        }
+
+        .price {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #0ea5e9;
+        }
+
+        .order-btn {
+            background-color: #0ea5e9;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+
+        .order-btn:hover {
+            background-color: #0284c7;
+        }
+
+        /* Footer Styling */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e293b;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>🍔 Byte-Sized Bites</h1>
+        <p>Fuel up for your coding sessions with our delicious menu!</p>
+    </header>
+
+    <!-- Main Menu Catalogue -->
+    <main class="menu-container">
+        
+        <!-- Item 1 -->
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger">
+            <div class="item-content">
+                <h3>The Debugger Burger</h3>
+                <p class="description">A double-patty cheeseburger guaranteed to help you squash those bugs.</p>
+                <div class="item-footer">
+                    <span class="price">₹80.99</span>
+                    <button class="order-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Pizza">
+            <div class="item-content">
+                <h3>Binary Pepperoni Pizza</h3>
+                <p class="description">Crispy crust loaded with cheese, pepperoni, and 1s and 0s of flavor.</p>
+                <div class="item-footer">
+                    <span class="price">₹120.49</span>
+                    <button class="order-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=500&q=80" alt="Fries">
+            <div class="item-content">
+                <h3>Syntax Error Fries</h3>
+                <p class="description">Golden, crispy French fries salted to

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to your student dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#attendance">Attendance</a> |
+        <a href="#feedback">Feedback</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+
+            <p>
+                Welcome, Student! Use the navigation menu to access
+                your courses, attendance, profile and feedback.
+            </p>
+
+            <button type="button">View Notifications</button>
+            <button type="button">View Timetable</button>
+        </section>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+
+            <p><strong>Name:</strong> </p>
+            <p><strong>Course:</strong> B.Tech Computer Science and Engineering</p>
+            <p><strong>Year:</strong> First Year</p>
+            <p><strong>Student ID:</strong> CSE2026</p>
+
+            <button type="button">Edit Profile</button>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>Programming Fundamentals</li>
+                <li>Web Development</li>
+                <li>Computer Fundamentals</li>
+                <li>Mathematics</li>
+            </ul>
+
+            <button type="button">View Course Details</button>
+        </section>
+
+        <section id="attendance">
+            <h2>Attendance</h2>
+
+            <table border="1">
+
+                <tr>
+                    <th>Subject</th>
+                    <th>Total Classes</th>
+                    <th>Classes Attended</th>
+                    <th>Attendance</th>
+                </tr>
+
+                <tr>
+                    <td>Programming</td>
+                    <td>30</td>
+                    <td>27</td>
+                    <td>90%</td>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>25</td>
+                    <td>22</td>
+                    <td>88%</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>28</td>
+                    <td>24</td>
+                    <td>86%</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <section id="feedback">
+
+            <h2>Feedback</h2>
+
+            <form>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="subject">Subject:</label>
+
+                <select id="subject" name="subject">
+                    <option value="course">Course</option>
+                    <option value="faculty">Faculty</option>
+                    <option value="portal">Student Portal</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Your Feedback:</label>
+                <br>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="40"
+                          required></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <p>
+                <strong>Feedback Message:</strong>
+                Thank you for your feedback. Your response has been
+                received successfully.
+            </p>
+
+        </section>
+
+        <aside>
+
+            <h2>Important Notices</h2>
+
+            <ul>
+                <li>Mid-semester examinations begin next month.</li>
+                <li>Assignment submission deadline is Friday.</li>
+                <li>Check the timetable for updated class timings.</li>
+            </ul>
+
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: studentportal@example.com</p>
+
+        <p>Phone: +91 98765 43210</p>
+
+        <p>&copy; 2026 College Student Portal</p>
+
+    </footer>
+
+</body>
+
+</html>

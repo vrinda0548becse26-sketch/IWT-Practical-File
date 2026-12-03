@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Accessible College Student Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to the accessible student portal</p>
+    </header>
+
+    <!-- Keyboard-friendly navigation using links -->
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#attendance">Attendance</a> |
+        <a href="#feedback">Feedback</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home" aria-labelledby="home-heading">
+
+            <h2 id="home-heading">Dashboard</h2>
+
+            <p>
+                Welcome to the student portal. Use the navigation links
+                above to access different sections of the portal.
+            </p>
+
+            <button type="button" aria-label="View student notifications">
+                View Notifications
+            </button>
+
+            <button type="button" aria-label="View class timetable">
+                View Timetable
+            </button>
+
+        </section>
+
+        <section id="profile" aria-labelledby="profile-heading">
+
+            <h2 id="profile-heading">Student Profile</h2>
+
+            <img src="student.jpg"
+                 alt="Student profile photograph">
+
+            <p>
+                <strong>Name:</strong>
+            </p>
+
+            <p>
+                <strong>Course:</strong>
+                B.Tech Computer Science and Engineering
+            </p>
+
+            <p>
+                <strong>Year:</strong> First Year
+            </p>
+
+            <p>
+                <strong>Student ID:</strong> CSE2026
+            </p>
+
+            <button type="button" aria-label="Edit student profile">
+                Edit Profile
+            </button>
+
+        </section>
+
+        <section id="courses" aria-labelledby="courses-heading">
+
+            <h2 id="courses-heading">My Courses</h2>
+
+            <ul>
+                <li>Programming Fundamentals</li>
+                <li>Web Development</li>
+                <li>Computer Fundamentals</li>
+                <li>Mathematics</li>
+            </ul>
+
+            <button type="button">
+                View Course Details
+            </button>
+
+        </section>
+
+        <section id="attendance" aria-labelledby="attendance-heading">
+
+            <h2 id="attendance-heading">Attendance</h2>
+
+            <table border="1">
+
+                <caption>
+                    Student Attendance Report
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Total Classes</th>
+                        <th scope="col">Classes Attended</th>
+                        <th scope="col">Attendance</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th scope="row">Programming</th>
+                        <td>30</td>
+                        <td>27</td>
+                        <td>90%</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Web Development</th>
+                        <td>25</td>
+                        <td>22</td>
+                        <td>88%</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Mathematics</th>
+                        <td>28</td>
+                        <td>24</td>
+                        <td>86%</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section id="feedback" aria-labelledby="feedback-heading">
+
+            <h2 id="feedback-heading">Student Feedback</h2>
+
+            <form>
+
+                <fieldset>
+
+                    <legend>Feedback Form</legend>
+
+                    <p>
+                        <label for="name">Full Name:</label>
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               required
+                               autocomplete="name">
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               required
+                               autocomplete="email">
+                    </p>
+
+                    <p>
+                        <label for="subject">Feedback Subject:</label>
+
+                        <select id="subject"
+                                name="subject"
+                                required>
+
+                            <option value="">Select a subject</option>
+                            <option value="course">Course</option>
+                            <option value="faculty">Faculty</option>
+                            <option value="portal">Student Portal</option>
+                            <option value="other">Other</option>
+
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Your Feedback:</label>
+                        <br>
+
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  cols="40"
+                                  required
+                                  aria-describedby="feedback-help"></textarea>
+                    </p>
+
+                    <p id="feedback-help">
+                        Please provide clear and useful feedback.
+                    </p>
+
+                    <button type="submit">
+                        Submit Feedback
+                    </button>
+
+                    <button type="reset">
+                        Clear Form
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+            <p role="status">
+                Thank you for your feedback.
+            </p>
+
+        </section>
+
+        <aside aria-labelledby="notice-heading">
+
+            <h2 id="notice-heading">Important Notices</h2>
+
+            <ul>
+                <li>Mid-semester examinations begin next month.</li>
+                <li>Assignment submission deadline is Friday.</li>
+                <li>Check the timetable for updated class timings.</li>
+            </ul>
+
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+
+        <h2>Contact Us</h2>
+
+        <address>
+            Email:
+            <a href="mailto:studentportal@example.com">
+                studentportal@example.com
+            </a>
+            <br>
+            Phone: +91 98765 43210
+        </address>
+
+        <p>&copy; 2026 College Student Portal</p>
+
+    </footer>
+
+</body>
+
+</html>
